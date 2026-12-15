@@ -1,0 +1,36 @@
+{
+  "name": "steel-front",
+  "version": "1.0.0",
+  "description": "Steel Front - 2D War Thunder",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "24.13.3"
+  },
+  "build": {
+    "appId": "com.steelfront.game",
+    "productName": "Steel Front",
+    "files": [
+      "steel-front.html",
+      "js/**/*",
+      "main.js"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Steel Front"
+    }
+  },
+  "allowScripts": {
+    "electron@30.0.0": true
+  }
+}
